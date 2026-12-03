@@ -7,6 +7,9 @@ import FtaExplainerPage from '@/components/pages/FtaExplainerPage';
 import NewsArticlePage from '@/components/pages/NewsArticlePage';
 import ExperiencePreviewPage from '@/components/pages/ExperiencePreviewPage';
 import SipPreviewPage from '@/components/pages/SipPreviewPage';
+import NewZealandFoodExportsPage from '@/components/pages/NewZealandFoodExportsPage';
+import NewZealandWoolExportsPage from '@/components/pages/NewZealandWoolExportsPage';
+import ZespriKiwifruitsPage from '@/components/pages/ZespriKiwifruitsPage';
 import InnerPage from '@/components/inzbc/InnerPage';
 import { EVENT_SLUGS, INZBC_EVENTS } from '@/components/inzbc/bodies';
 import { PAGES } from '@/components/inzbc/pages';
@@ -88,7 +91,22 @@ const router = createBrowserRouter(
           element: <ExperiencePreviewPage />,
           routeMetadata: { pageIdentifier: 'experience-preview' },
         },
-        ...NEWS_POSTS.filter((post) => post.path).map((post) => ({
+        {
+          path: 'news/new-zealand-food-exports-india-nzte-research',
+          element: <NewZealandFoodExportsPage />,
+          routeMetadata: { pageIdentifier: 'new-zealand-food-exports-india-nzte-research' },
+        },
+        {
+          path: 'news/new-zealand-wool-exports-india-raj-group',
+          element: <NewZealandWoolExportsPage />,
+          routeMetadata: { pageIdentifier: 'new-zealand-wool-exports-india-raj-group' },
+        },
+        {
+          path: 'news/zespri-india-kiwifruit-grower-cooperation',
+          element: <ZespriKiwifruitsPage />,
+          routeMetadata: { pageIdentifier: 'zespri-india-kiwifruit-grower-cooperation' },
+        },
+        ...NEWS_POSTS.filter((post) => post.path && !['new-zealand-food-exports-india-nzte-research', 'new-zealand-wool-exports-india-raj-group', 'zespri-india-kiwifruit-grower-cooperation'].includes(post.slug)).map((post) => ({
           path: post.path!.replace(/^\//, ''),
           element: <NewsArticlePage post={post} />,
           routeMetadata: { pageIdentifier: post.slug },
