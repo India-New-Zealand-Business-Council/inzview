@@ -105,7 +105,7 @@ export const NEWS_POSTS: readonly NewsPost[] = [
     excerpt: "NZTE research shows strong interest in New Zealand food among surveyed Indian shoppers. Food safety gives exporters a practical way to show why their products are worth paying more for.",
     path: "/news/new-zealand-food-exports-india-nzte-research",
     seo: {
-      title: "New Zealand Food Exports to India | NZTE Research | INZBC",
+      title: "New Zealand Food Exports to India | NZTE Research",
       description: "NZTE research shows what surveyed Indian shoppers value in New Zealand food and how exporters can use food safety to support premium positioning.",
     },
     sourceUrl: "https://my.nzte.govt.nz/article/20261120-indias-premium-fb-consumer-market-how-nz-exporters-can-stand-out",
@@ -128,7 +128,7 @@ export const NEWS_POSTS: readonly NewsPost[] = [
     excerpt: "India's Raj Group already buys New Zealand wool and sees scope for closer supplier relationships to improve supply reliability and manage price swings.",
     path: "/news/new-zealand-wool-exports-india-raj-group",
     seo: {
-      title: "New Zealand Wool Exports to India | Raj Group | INZBC",
+      title: "New Zealand Wool Exports to India | Raj Group",
       description: "Indian textile maker Raj Group sees scope for closer ties with New Zealand wool growers to improve supply reliability and manage price volatility.",
     },
     sourceUrl: "https://www.farmersweekly.co.nz/meeting-the-markets/india-unlocking-a-growing-consumer-market/indian-textile-giant-eyes-closer-ties-with-nz-wool-growers/",
@@ -152,7 +152,7 @@ export const NEWS_POSTS: readonly NewsPost[] = [
     excerpt: "Zespri sees a role for New Zealand orchard expertise in helping Indian growers lift productivity while building demand for fruit from both countries.",
     path: "/news/zespri-india-kiwifruit-grower-cooperation",
     seo: {
-      title: "Zespri and India's Kiwifruit Growers | INZBC",
+      title: "Zespri and India's Kiwifruit Growers",
       description: "Zespri explains how working with Indian green kiwifruit growers can improve orchard productivity and support New Zealand's seasonal export opportunity.",
     },
     sourceUrl: "https://www.farmersweekly.co.nz/meeting-the-markets/india-unlocking-a-growing-consumer-market/zespri-says-helping-indian-kiwifruit-growers-is-an-opportunity-not-a-threat/",
