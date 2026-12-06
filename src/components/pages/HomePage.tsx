@@ -1602,6 +1602,24 @@ export default function HomePage() {
   return (
     <ClickSpark>
       <link rel="canonical" href="https://www.inzbc.org" />
+      <script type="application/ld+json">
+        {JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'VideoObject',
+          name: 'INZBC Annual Address 2026 Highlights | India New Zealand Business Council',
+          description: 'Watch highlights from the INZBC Annual Address 2026, held at AUT Auckland on 4 December, featuring business leaders, diplomatic representatives and industry experts.',
+          thumbnailUrl: 'https://static.wixstatic.com/media/df219d_bd6f4d19a7ad4c338e68523b70541f2e~mv2.jpg',
+          uploadDate: '2026-12-06',
+          duration: 'PT1M36S',
+          contentUrl: 'https://video.wixstatic.com/video/df219d_1467e72d49ce42aa8d4b19c8f86e08a1/file',
+          inLanguage: 'en-NZ',
+          publisher: {
+            '@type': 'Organization',
+            name: 'India New Zealand Business Council',
+            url: 'https://www.inzbc.org/',
+          },
+        })}
+      </script>
       <div ref={pageRef} className="home-page">
         <EffectsWorld />
       <a href="#main-content" className="home-skip-link">
@@ -1761,6 +1779,38 @@ export default function HomePage() {
             <h2 id="gallery-title" className="home-gallery__title">
               INZBC in the room
             </h2>
+
+            {/* Featured video: INZBC Annual Address 2026 */}
+            <div className="home-gallery__featured-video">
+              <div className="home-gallery__video-container">
+                <div className="home-gallery__video-wrapper">
+                  <video
+                    preload="none"
+                    poster="https://static.wixstatic.com/media/df219d_bd6f4d19a7ad4c338e68523b70541f2e~mv2.jpg"
+                    controls
+                    controlsList="nodownload"
+                    className="home-gallery__video"
+                    playsInline aria-labelledby="annual-address-video-title" aria-describedby="annual-address-video-caption annual-address-video-poster"
+                  >
+                    <source src="https://video.wixstatic.com/video/df219d_1467e72d49ce42aa8d4b19c8f86e08a1/file" type="video/mp4" />
+                    Your browser does not support the video tag.
+                  </video>
+                </div>
+              </div>
+              <div className="home-gallery__video-info">
+                <h3 className="home-gallery__video-title">INZBC Annual Address 2026 | Event Highlights</h3>
+                <p className="home-gallery__video-caption">
+                  Highlights from the INZBC Annual Address 2026, held on 4 December at Auckland University of Technology, bringing together business leaders, government representatives and industry experts to celebrate India-New Zealand engagement.
+                </p>
+                <details className="home-gallery__video-details">
+                  <summary>More information</summary>
+                  <p>
+                    The India New Zealand Business Council hosted its Annual Address and End of Year Gathering on 4 December 2026 at Auckland University of Technology (AUT). The event brought together business leaders, diplomatic representatives and industry experts to discuss India-New Zealand business relations, trade, investment and collaboration. The video captures highlights from the keynote address, leadership presentations, industry panel discussion and event proceedings.
+                  </p>
+                </details>
+              </div>
+            </div>
+
             <div className="home-gallery__strip-wrap">
               <GalleryCarousel photos={GALLERY_PHOTOS} />
             </div>

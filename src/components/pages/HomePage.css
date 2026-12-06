@@ -415,6 +415,80 @@
   text-transform: uppercase;
 }
 
+/* Featured video section: 16:9 responsive player with title, caption, and expandable details */
+.home-gallery__featured-video {
+  grid-column: 1 / -1;
+  margin-bottom: 1rem;
+}
+
+.home-gallery__video-container {
+  margin-bottom: 1rem;
+}
+
+.home-gallery__video-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(26, 11, 63, 0.12);
+}
+
+.home-gallery__video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #000;
+}
+
+.home-gallery__video-info {
+  padding: 0;
+}
+
+.home-gallery__video-title {
+  margin: 0 0 0.5rem;
+  color: var(--home-ink);
+  font-family: Poppins, system-ui, sans-serif;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.home-gallery__video-caption {
+  margin: 0 0 0.75rem;
+  color: var(--home-body);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.home-gallery__video-details {
+  margin: 0;
+  color: var(--home-body);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.home-gallery__video-details summary {
+  cursor: pointer;
+  color: var(--home-ink);
+  font-weight: 500;
+  padding: 0.5rem 0;
+  user-select: none;
+}
+
+.home-gallery__video-details summary:hover {
+  color: var(--home-plum);
+}
+
+.home-gallery__video-details[open] summary {
+  margin-bottom: 0.75rem;
+}
+
+.home-gallery__video-details p {
+  margin: 0;
+  padding: 0;
+}
+
 /* One fixed 3:2 box at every width. The strip is absolutely positioned so the photos can't
    size the box: before, the box grew to the tallest photo loaded so far (496px, then 720,
    then 991 on desktop once a portrait photo loaded), so the order of the photos changed
