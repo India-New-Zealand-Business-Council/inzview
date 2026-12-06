@@ -1798,8 +1798,9 @@ export default function HomePage() {
                 </div>
               </div>
               <div className="home-gallery__video-info">
-                <h3 className="home-gallery__video-title">INZBC Annual Address 2026 | Event Highlights</h3>
-                <p className="home-gallery__video-caption">
+                <span id="annual-address-video-poster" hidden>Indian High Commissioner Muanpuii Saiawi speaking at the INZBC Annual Address 2026 at Auckland University of Technology.</span>
+                <h3 id="annual-address-video-title" className="home-gallery__video-title">INZBC Annual Address 2026 | Event Highlights</h3>
+                <p id="annual-address-video-caption" className="home-gallery__video-caption">
                   Highlights from the INZBC Annual Address 2026, held on 4 December at Auckland University of Technology, bringing together business leaders, government representatives and industry experts to celebrate India-New Zealand engagement.
                 </p>
                 <details className="home-gallery__video-details">
