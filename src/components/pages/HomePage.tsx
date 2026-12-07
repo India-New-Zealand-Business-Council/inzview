@@ -274,6 +274,44 @@ function VideoCarousel() {
 }
 
 const GALLERY_PHOTOS = [
+  // 6 new photos added 7 Dec 2026 - INZBC Annual Address 2026 at AUT Auckland
+  // Prepended to existing 56 photos (15 from Nov 28 + 14 from Nov 23 + 27 original)
+  {
+    src: 'https://static.wixstatic.com/media/df219d_b1d8392a25174156ab6b8d744da56a72~mv2.jpg',
+    alt: 'Audience members face the stage at Auckland University of Technology, viewed from the back of the room.',
+    caption: 'Business, government and industry guests gather at Auckland University of Technology for the INZBC Annual Address 2026.',
+    fit: 'contain',
+  },
+  {
+    src: 'https://static.wixstatic.com/media/df219d_ffe2508147634ffa89fb71ec96c8806e~mv2.jpg',
+    alt: 'Muanpuii Saiawi speaks at the AUT lectern beside the Indian and New Zealand flags.',
+    caption: 'Her Excellency Muanpuii Saiawi, High Commissioner of India to New Zealand, speaks at the INZBC Annual Address 2026.',
+    fit: 'contain',
+  },
+  {
+    src: 'https://static.wixstatic.com/media/df219d_18a7de9253d64f7cb8021ee7921da08a~mv2.jpg',
+    alt: 'Bharat Chawla is at the lectern while five panellists sit on stage facing the audience.',
+    caption: 'INZBC Chair Bharat Chawla moderates Beyond the FTA: Turning Opportunity into Growth, a discussion with panellists from business, banking, government and sport.',
+    fit: 'contain',
+  },
+  {
+    src: 'https://static.wixstatic.com/media/df219d_7063f6ddf7d44d0ab7f6478ef9959ad6~mv2.jpeg',
+    alt: 'Ajaz Patel and INZBC board members pose around the AUT lectern in front of the Indian and New Zealand flags.',
+    caption: 'INZBC board members join BLACKCAPS cricketer and Annual Address panellist Ajaz Patel for a group photograph at AUT in Auckland.',
+    fit: 'contain',
+  },
+  {
+    src: 'https://static.wixstatic.com/media/df219d_add6f27fcd6b4f0bafd6e28f32c1d3e0~mv2.jpeg',
+    alt: 'Two representatives sign documents at a table while guests stand behind them.',
+    caption: 'INZBC and the Telangana Chambers of Commerce and Industry sign a memorandum of understanding to strengthen business links and commercial cooperation between New Zealand and India.',
+    fit: 'contain',
+  },
+  {
+    src: 'https://static.wixstatic.com/media/df219d_916946b3aeae4b55921d315af91d23e8~mv2.jpg',
+    alt: 'Six people stand beside the AUT lectern, with the Indian and New Zealand flags behind them.',
+    caption: 'INZBC board members join representatives from Bank of New Zealand and the University of Canterbury, alongside India\'s High Commissioner, at the Annual Address 2026.',
+    fit: 'contain',
+  },
   // 15 new photos added 28 Nov 2026 - New Zealand–India Business, Sport and Innovation Summit
   // Prepended to existing 41 photos
   {
