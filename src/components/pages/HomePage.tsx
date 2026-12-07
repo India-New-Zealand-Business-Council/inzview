@@ -134,10 +134,7 @@ const EVENT_PHOTOS = [
 const GUJARAT_ENERGY_ROUNDTABLE =
   'Energy Sector Business Leaders Roundtable with the visiting Energy delegation from Gujarat led by Hon Shri Rushikesh Ganeshbhai Patel, Minister of Energy and Petrochemicals Department for the Government of Gujarat'
 
-/** Three-slide video carousel: one 16:9 video at a time with keyboard-accessible Previous/Next
-    buttons, a slide indicator, and expandable "More information" for each slide. Videos pause
-    on slide change, use preload="none", no autoplay or looping. Slide 1 is the existing video;
-    Slides 2 and 3 use the provided Wix video URLs. */
+/** Annual Address video carousel with one 16:9 player and expandable details per slide. */
 function VideoCarousel() {
   const videoSlides = [
     {
@@ -266,7 +263,7 @@ function VideoCarousel() {
         </p>
         <details key={`details-${currentSlide}`} className="home-gallery__video-details">
           <summary>More information</summary>
-          <p>{slide.moreInfo}</p>
+          {typeof slide.moreInfo === 'string' ? <p>{slide.moreInfo}</p> : slide.moreInfo}
         </details>
         <div className="home-gallery__video-indicator" aria-live="polite" aria-atomic="true">
           {currentSlide + 1} / {videoSlides.length}
