@@ -149,20 +149,49 @@ function VideoCarousel() {
       posterDescription: 'Indian High Commissioner Muanpuii Saiawi speaking at the INZBC Annual Address 2026 at Auckland University of Technology.',
     },
     {
-      title: 'INZBC Annual Address 2026 | Her Excellency Muanpuii Saiawi',
-      caption: 'Highlights from the keynote address by Her Excellency Muanpuii Saiawi, High Commissioner of India to New Zealand, at the INZBC Annual Address 2026.',
-      moreInfo: 'Speaking at Auckland University of Technology on 4 December 2026, the High Commissioner looked at what India and New Zealand can build together following the signing of the Free Trade Agreement. She highlighted India’s scale, capital, digital capability and manufacturing strength, and pointed to science, technology and innovation as areas where the two countries can combine their strengths.',
-      src: 'https://video.wixstatic.com/video/df219d_ab51500b9387496a9e4904fba4cf53b9/file',
-      poster: undefined,
-      posterDescription: undefined,
-    },
-    {
       title: 'INZBC Annual Address 2026 | Amy Malcolm',
       caption: 'Highlights from the host’s welcome by Amy Malcolm, Assistant Vice-Chancellor Engagement and Head of the Vice-Chancellor’s Office at Auckland University of Technology (AUT), at the INZBC Annual Address 2026.',
       moreInfo: 'Welcoming guests to AUT on 4 December 2026, Amy Malcolm spoke about how education, research, entrepreneurship, trade and personal connections are strengthening the New Zealand–India relationship. She said AUT was home to more than 800 Indian students and counted more than 7,000 graduates who hold Indian citizenship among its alumni.',
       src: 'https://video.wixstatic.com/video/df219d_7298efce23104bd0ba2cac5056d39955/file',
-      poster: undefined,
-      posterDescription: undefined,
+      poster: 'https://static.wixstatic.com/media/df219d_5faa5b29f57d499b821044541495aaaf~mv2.jpg',
+      posterDescription: 'Amy Malcolm delivering her welcome address at the lectern at Auckland University of Technology.',
+    },
+    {
+      title: 'INZBC Annual Address 2026 | Her Excellency Muanpuii Saiawi',
+      caption: 'Highlights from the keynote address by Her Excellency Muanpuii Saiawi, High Commissioner of India to New Zealand, at the INZBC Annual Address 2026.',
+      moreInfo: 'Speaking at Auckland University of Technology on 4 December 2026, the High Commissioner looked at what India and New Zealand can build together following the signing of the Free Trade Agreement. She highlighted India’s scale, capital, digital capability and manufacturing strength, and pointed to science, technology and innovation as areas where the two countries can combine their strengths.',
+      src: 'https://video.wixstatic.com/video/df219d_ab51500b9387496a9e4904fba4cf53b9/file',
+      poster: 'https://static.wixstatic.com/media/df219d_f03fe5434ebf4e11bd6e89b099bcdf7d~mv2.jpg',
+      posterDescription: 'Indian High Commissioner Muanpuii Saiawi delivering her keynote at the lectern at Auckland University of Technology.',
+    },
+    {
+      title: 'INZBC Annual Address 2026 | Panel Discussion Highlights',
+      caption: 'Business and industry leaders share their perspectives on India-New Zealand engagement, emerging opportunities and future collaboration at the INZBC Annual Address 2026, held at AUT Auckland on 4 December.',
+      moreInfo: (
+        <>
+          <p>The India New Zealand Business Council brought together leaders from business, government, banking, sport and industry for a panel discussion at its Annual Address 2026, held on 4 December at Auckland University of Technology. INZBC Chair Bharat Chawla moderated the discussion on opportunities to strengthen India–New Zealand engagement.</p>
+          <p><strong>Moderator</strong> Bharat Chawla, Chair, India New Zealand Business Council.</p>
+          <p><strong>Panellists</strong></p>
+          <ul style={{ listStyleType: 'disc', paddingInlineStart: '1.5rem' }}>
+            <li>Ajaz Patel, BLACKCAPS cricketer</li>
+            <li>Tyler Hammond, Director, Tiraki Wines</li>
+            <li>Mike Stephens, Special Advisor, Industry Growth, Ministry for Primary Industries</li>
+            <li>Karthik Maheshwaram, President, Telangana Chambers of Commerce and Industry (TECCI)</li>
+            <li>Franky Wang, Head of Asia Business Activation, Bank of New Zealand</li>
+          </ul>
+          <p><strong>Discussion themes</strong></p>
+          <ul style={{ listStyleType: 'disc', paddingInlineStart: '1.5rem' }}>
+            <li>Preparing New Zealand businesses to enter the Indian market</li>
+            <li>Developing the market for New Zealand wine in India</li>
+            <li>Maintaining consistent quality and supply in primary industries</li>
+            <li>How sport and technology can support stronger ties</li>
+          </ul>
+          <p><a href="/fta" className="underline">INZBC’s FTA business guidance</a></p>
+        </>
+      ),
+      src: 'https://video.wixstatic.com/video/df219d_56de8cb1eedc456bb6f99070e404cfb2/file',
+      poster: 'https://static.wixstatic.com/media/df219d_ffb8187a56764d12a2aa273a81e2e115~mv2.jpg',
+      posterDescription: 'Audience view of the INZBC Annual Address 2026 moderator and panellists on stage at Auckland University of Technology.',
     },
   ] as const;
 
