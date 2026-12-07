@@ -205,27 +205,23 @@ function VideoCarousel() {
             <source src={slide.src} type="video/mp4" />
             Your browser does not support the video tag.
           </video>
+          <button
+            type="button"
+            aria-label="Previous video"
+            className="home-gallery__nav home-gallery__nav--prev"
+            onClick={goToPrevious}
+          >
+            <ChevronLeft aria-hidden="true" size={20} />
+          </button>
+          <button
+            type="button"
+            aria-label="Next video"
+            className="home-gallery__nav home-gallery__nav--next"
+            onClick={goToNext}
+          >
+            <ChevronRight aria-hidden="true" size={20} />
+          </button>
         </div>
-      </div>
-
-      {/* Navigation buttons */}
-      <div className="home-gallery__video-nav">
-        <button
-          type="button"
-          aria-label="Previous video"
-          className="home-gallery__nav home-gallery__nav--prev"
-          onClick={goToPrevious}
-        >
-          <ChevronLeft aria-hidden="true" size={20} />
-        </button>
-        <button
-          type="button"
-          aria-label="Next video"
-          className="home-gallery__nav home-gallery__nav--next"
-          onClick={goToNext}
-        >
-          <ChevronRight aria-hidden="true" size={20} />
-        </button>
       </div>
 
       {/* Video info and slide indicator */}
