@@ -151,14 +151,14 @@ function VideoCarousel() {
     {
       title: 'INZBC Annual Address 2026 | Her Excellency Muanpuii Saiawi',
       caption: 'Highlights from the keynote address by Her Excellency Muanpuii Saiawi, High Commissioner of India to New Zealand, at the INZBC Annual Address 2026.',
-      moreInfo: 'Speaking at Auckland University of Technology on 4 December 2026, the High Commissioner looked at what India and New Zealand can build together following the signing of the Free Trade Agreement. She highlighted India\'s scale, capital, digital capability and manufacturing strength, and pointed to science, technology and innovation as areas where the two countries can combine their strengths.',
+      moreInfo: 'Speaking at Auckland University of Technology on 4 December 2026, the High Commissioner looked at what India and New Zealand can build together following the signing of the Free Trade Agreement. She highlighted India’s scale, capital, digital capability and manufacturing strength, and pointed to science, technology and innovation as areas where the two countries can combine their strengths.',
       src: 'https://video.wixstatic.com/video/df219d_ab51500b9387496a9e4904fba4cf53b9/file',
       poster: undefined,
       posterDescription: undefined,
     },
     {
       title: 'INZBC Annual Address 2026 | Amy Malcolm',
-      caption: 'Highlights from the host\'s welcome by Amy Malcolm, Assistant Vice-Chancellor Engagement and Head of the Vice-Chancellor\'s Office at Auckland University of Technology (AUT), at the INZBC Annual Address 2026.',
+      caption: 'Highlights from the host’s welcome by Amy Malcolm, Assistant Vice-Chancellor Engagement and Head of the Vice-Chancellor’s Office at Auckland University of Technology (AUT), at the INZBC Annual Address 2026.',
       moreInfo: 'Welcoming guests to AUT on 4 December 2026, Amy Malcolm spoke about how education, research, entrepreneurship, trade and personal connections are strengthening the New Zealand–India relationship. She said AUT was home to more than 800 Indian students and counted more than 7,000 graduates who hold Indian citizenship among its alumni.',
       src: 'https://video.wixstatic.com/video/df219d_7298efce23104bd0ba2cac5056d39955/file',
       poster: undefined,
@@ -239,7 +239,7 @@ function VideoCarousel() {
         <p id={`video-carousel-caption-${currentSlide}`} className="home-gallery__video-caption">
           {slide.caption}
         </p>
-        <details className="home-gallery__video-details">
+        <details key={`details-${currentSlide}`} className="home-gallery__video-details">
           <summary>More information</summary>
           <p>{slide.moreInfo}</p>
         </details>
