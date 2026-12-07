@@ -187,7 +187,7 @@ function VideoCarousel() {
         </>
       ),
       src: 'https://video.wixstatic.com/video/df219d_56de8cb1eedc456bb6f99070e404cfb2/file',
-      poster: 'https://static.wixstatic.com/media/df219d_ffb8187a56764d12a2aa273a81e2e115~mv2.jpg',
+      poster: 'https://static.wixstatic.com/media/df219d_0fc151bd89914800932a322970bf63ec~mv2.jpg',
       posterDescription: 'Audience view of the INZBC Annual Address 2026 moderator and panellists on stage at Auckland University of Technology.',
     },
   ] as const;
