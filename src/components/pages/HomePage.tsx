@@ -134,6 +134,123 @@ const EVENT_PHOTOS = [
 const GUJARAT_ENERGY_ROUNDTABLE =
   'Energy Sector Business Leaders Roundtable with the visiting Energy delegation from Gujarat led by Hon Shri Rushikesh Ganeshbhai Patel, Minister of Energy and Petrochemicals Department for the Government of Gujarat'
 
+/** Three-slide video carousel: one 16:9 video at a time with keyboard-accessible Previous/Next
+    buttons, a slide indicator, and expandable "More information" for each slide. Videos pause
+    on slide change, use preload="none", no autoplay or looping. Slide 1 is the existing video;
+    Slides 2 and 3 use the provided Wix video URLs. */
+function VideoCarousel() {
+  const videoSlides = [
+    {
+      title: 'INZBC Annual Address 2026 | Event Highlights',
+      caption: 'Highlights from the INZBC Annual Address 2026, held on 4 December at Auckland University of Technology, bringing together business leaders, government representatives and industry experts to celebrate India-New Zealand engagement.',
+      moreInfo: 'The India New Zealand Business Council hosted its Annual Address and End of Year Gathering on 4 December 2026 at Auckland University of Technology (AUT). The event brought together business leaders, diplomatic representatives and industry experts to discuss India-New Zealand business relations, trade, investment and collaboration. The video captures highlights from the keynote address, leadership presentations, industry panel discussion and event proceedings.',
+      src: 'https://video.wixstatic.com/video/df219d_1467e72d49ce42aa8d4b19c8f86e08a1/file',
+      poster: 'https://static.wixstatic.com/media/df219d_bd6f4d19a7ad4c338e68523b70541f2e~mv2.jpg',
+      posterDescription: 'Indian High Commissioner Muanpuii Saiawi speaking at the INZBC Annual Address 2026 at Auckland University of Technology.',
+    },
+    {
+      title: 'INZBC Annual Address 2026 | Her Excellency Muanpuii Saiawi',
+      caption: 'Highlights from the keynote address by Her Excellency Muanpuii Saiawi, High Commissioner of India to New Zealand, at the INZBC Annual Address 2026.',
+      moreInfo: 'Speaking at Auckland University of Technology on 4 December 2026, the High Commissioner looked at what India and New Zealand can build together following the signing of the Free Trade Agreement. She highlighted India\'s scale, capital, digital capability and manufacturing strength, and pointed to science, technology and innovation as areas where the two countries can combine their strengths.',
+      src: 'https://video.wixstatic.com/video/df219d_ab51500b9387496a9e4904fba4cf53b9/file',
+      poster: undefined,
+      posterDescription: undefined,
+    },
+    {
+      title: 'INZBC Annual Address 2026 | Amy Malcolm',
+      caption: 'Highlights from the host\'s welcome by Amy Malcolm, Assistant Vice-Chancellor Engagement and Head of the Vice-Chancellor\'s Office at Auckland University of Technology (AUT), at the INZBC Annual Address 2026.',
+      moreInfo: 'Welcoming guests to AUT on 4 December 2026, Amy Malcolm spoke about how education, research, entrepreneurship, trade and personal connections are strengthening the New Zealand–India relationship. She said AUT was home to more than 800 Indian students and counted more than 7,000 graduates who hold Indian citizenship among its alumni.',
+      src: 'https://video.wixstatic.com/video/df219d_7298efce23104bd0ba2cac5056d39955/file',
+      poster: undefined,
+      posterDescription: undefined,
+    },
+  ] as const;
+
+  const [currentSlide, setCurrentSlide] = useState(0);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  const goToSlide = (index: number) => {
+    // Pause the current video before switching
+    if (videoRef.current) {
+      videoRef.current.pause();
+    }
+    setCurrentSlide(index);
+  };
+
+  const goToPrevious = () => {
+    goToSlide((currentSlide - 1 + videoSlides.length) % videoSlides.length);
+  };
+
+  const goToNext = () => {
+    goToSlide((currentSlide + 1) % videoSlides.length);
+  };
+
+  const slide = videoSlides[currentSlide];
+
+  return (
+    <div className="home-gallery__video-carousel">
+      <div className="home-gallery__video-container">
+        <div className="home-gallery__video-wrapper" key={`video-${currentSlide}`}>
+          <video
+            ref={videoRef}
+            preload="none"
+            poster={slide.poster}
+            controls
+            controlsList="nodownload"
+            className="home-gallery__video"
+            playsInline
+            aria-labelledby={`video-carousel-title-${currentSlide}`}
+            aria-describedby={`video-carousel-caption-${currentSlide} video-carousel-poster-${currentSlide}`}
+          >
+            <source src={slide.src} type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        </div>
+      </div>
+
+      {/* Navigation buttons */}
+      <div className="home-gallery__video-nav">
+        <button
+          type="button"
+          aria-label="Previous video"
+          className="home-gallery__video-nav-btn home-gallery__video-nav-btn--prev"
+          onClick={goToPrevious}
+        >
+          <ChevronLeft aria-hidden="true" size={20} />
+        </button>
+        <button
+          type="button"
+          aria-label="Next video"
+          className="home-gallery__video-nav-btn home-gallery__video-nav-btn--next"
+          onClick={goToNext}
+        >
+          <ChevronRight aria-hidden="true" size={20} />
+        </button>
+      </div>
+
+      {/* Video info and slide indicator */}
+      <div className="home-gallery__video-info">
+        <span id={`video-carousel-poster-${currentSlide}`} hidden>
+          {slide.posterDescription}
+        </span>
+        <h3 id={`video-carousel-title-${currentSlide}`} className="home-gallery__video-title">
+          {slide.title}
+        </h3>
+        <p id={`video-carousel-caption-${currentSlide}`} className="home-gallery__video-caption">
+          {slide.caption}
+        </p>
+        <details className="home-gallery__video-details">
+          <summary>More information</summary>
+          <p>{slide.moreInfo}</p>
+        </details>
+        <div className="home-gallery__video-indicator" aria-live="polite" aria-atomic="true">
+          {currentSlide + 1} / {videoSlides.length}
+        </div>
+      </div>
+    </div>
+  );
+}
+
 const GALLERY_PHOTOS = [
   // 15 new photos added 28 Nov 2026 - New Zealand–India Business, Sport and Innovation Summit
   // Prepended to existing 41 photos
@@ -1780,36 +1897,9 @@ export default function HomePage() {
               INZBC in the room
             </h2>
 
-            {/* Featured video: INZBC Annual Address 2026 */}
+            {/* Featured video carousel: three slides */}
             <div className="home-gallery__featured-video">
-              <div className="home-gallery__video-container">
-                <div className="home-gallery__video-wrapper">
-                  <video
-                    preload="none"
-                    poster="https://static.wixstatic.com/media/df219d_bd6f4d19a7ad4c338e68523b70541f2e~mv2.jpg"
-                    controls
-                    controlsList="nodownload"
-                    className="home-gallery__video"
-                    playsInline aria-labelledby="annual-address-video-title" aria-describedby="annual-address-video-caption annual-address-video-poster"
-                  >
-                    <source src="https://video.wixstatic.com/video/df219d_1467e72d49ce42aa8d4b19c8f86e08a1/file" type="video/mp4" />
-                    Your browser does not support the video tag.
-                  </video>
-                </div>
-              </div>
-              <div className="home-gallery__video-info">
-                <span id="annual-address-video-poster" hidden>Indian High Commissioner Muanpuii Saiawi speaking at the INZBC Annual Address 2026 at Auckland University of Technology.</span>
-                <h3 id="annual-address-video-title" className="home-gallery__video-title">INZBC Annual Address 2026 | Event Highlights</h3>
-                <p id="annual-address-video-caption" className="home-gallery__video-caption">
-                  Highlights from the INZBC Annual Address 2026, held on 4 December at Auckland University of Technology, bringing together business leaders, government representatives and industry experts to celebrate India-New Zealand engagement.
-                </p>
-                <details className="home-gallery__video-details">
-                  <summary>More information</summary>
-                  <p>
-                    The India New Zealand Business Council hosted its Annual Address and End of Year Gathering on 4 December 2026 at Auckland University of Technology (AUT). The event brought together business leaders, diplomatic representatives and industry experts to discuss India-New Zealand business relations, trade, investment and collaboration. The video captures highlights from the keynote address, leadership presentations, industry panel discussion and event proceedings.
-                  </p>
-                </details>
-              </div>
+              <VideoCarousel />
             </div>
 
             <div className="home-gallery__strip-wrap">

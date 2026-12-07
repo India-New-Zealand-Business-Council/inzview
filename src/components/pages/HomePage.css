@@ -421,8 +421,14 @@
   margin-bottom: 1rem;
 }
 
+.home-gallery__video-carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
 .home-gallery__video-container {
-  margin-bottom: 1rem;
+  margin-bottom: 0;
 }
 
 .home-gallery__video-wrapper {
@@ -439,6 +445,49 @@
   width: 100%;
   height: 100%;
   background: #000;
+}
+
+.home-gallery__video-nav {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 0;
+  pointer-events: none;
+}
+
+.home-gallery__video-nav-btn {
+  position: absolute;
+  top: -2.5rem;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: var(--home-ink);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+  transition: color 0.2s ease;
+}
+
+.home-gallery__video-nav-btn:hover {
+  color: var(--home-plum);
+}
+
+.home-gallery__video-nav-btn:focus-visible {
+  outline: 3px solid var(--home-plum);
+  outline-offset: 4px;
+}
+
+.home-gallery__video-nav-btn--prev {
+  left: 0;
+}
+
+.home-gallery__video-nav-btn--next {
+  right: 0;
 }
 
 .home-gallery__video-info {
@@ -487,6 +536,13 @@
 .home-gallery__video-details p {
   margin: 0;
   padding: 0;
+}
+
+.home-gallery__video-indicator {
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  color: var(--home-body);
+  font-weight: 500;
 }
 
 /* One fixed 3:2 box at every width. The strip is absolutely positioned so the photos can't
