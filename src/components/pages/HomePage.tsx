@@ -213,7 +213,7 @@ function VideoCarousel() {
         <button
           type="button"
           aria-label="Previous video"
-          className="home-gallery__video-nav-btn home-gallery__video-nav-btn--prev"
+          className="home-gallery__nav home-gallery__nav--prev"
           onClick={goToPrevious}
         >
           <ChevronLeft aria-hidden="true" size={20} />
@@ -221,7 +221,7 @@ function VideoCarousel() {
         <button
           type="button"
           aria-label="Next video"
-          className="home-gallery__video-nav-btn home-gallery__video-nav-btn--next"
+          className="home-gallery__nav home-gallery__nav--next"
           onClick={goToNext}
         >
           <ChevronRight aria-hidden="true" size={20} />
