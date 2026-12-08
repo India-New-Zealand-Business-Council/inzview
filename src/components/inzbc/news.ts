@@ -27,7 +27,28 @@
  */
 export type NewsBlock = { type: 'p'; text: string } | { type: 'h'; text: string } | { type: 'ul'; items: string[] };
 
+export type NewsEditorialPhoto = {
+  src: string;
+  width: number;
+  height: number;
+  title: string;
+  alt: string;
+  caption: string;
+  description: string;
+  keywords: string[];
+};
+
 export type NewsPost = {
+  editorial?: {
+    draft: boolean;
+    author: string;
+    section: string;
+    standfirst: string;
+    keywords: string[];
+    lead: NewsEditorialPhoto;
+    support: NewsEditorialPhoto;
+    related: { label: string; href: string }[];
+  };
   slug: string;
   title: string;
   /** Display date, as given on the source (day month year). */
@@ -164,6 +185,113 @@ export const NEWS_POSTS: readonly NewsPost[] = [
       { type: "p", text: "[INZBC's FTA business guidance](https://www.inzbc.org/fta) provides practical steps for businesses preparing to enter or expand in India under the new agreement." },
       { type: "p", text: "Source published 6 November 2026." },
     ],
+  },
+  {
+    "slug": "inzbc-annual-address-2026-nz-india-fta",
+    "title": "After the FTA, the next deal is a local one",
+    "date": "Thought leadership · Draft",
+    "sortKey": "",
+    "cover": "https://static.wixstatic.com/media/df219d_18a7de9253d64f7cb8021ee7921da08a~mv2.jpg",
+    "coverFit": "contain",
+    "alt": "Bharat Chawla at the lectern beside the five INZBC Annual Address panellists at AUT.",
+    "excerpt": "At INZBC’s Annual Address at AUT, business leaders examined what it takes to use the New Zealand–India Free Trade Agreement. Their examples from wine, primary industries, banking, sport and Telangana point to practical priorities for 2027, from choosing a market to building partnerships that can deliver.",
+    "path": "/news/inzbc-annual-address-2026-nz-india-fta",
+    "seo": {
+      "title": "INZBC Annual Address 2026: Using the NZ–India FTA",
+      "description": "At the INZBC Annual Address 2026, business leaders explored how to use the New Zealand–India FTA, choose local partners and turn market access into sales."
+    },
+    "editorial": {
+      "draft": true,
+      "author": "India New Zealand Business Council",
+      "section": "Thought leadership",
+      "standfirst": "The INZBC Annual Address showed where the India–New Zealand trade agreement meets commercial reality, from choosing the right Indian state to financing market entry and building partnerships that can deliver.",
+      "keywords": [
+        "INZBC Annual Address 2026",
+        "New Zealand–India FTA",
+        "exporting to India",
+        "India market entry",
+        "Telangana business partnerships",
+        "New Zealand–India trade"
+      ],
+      "lead": {
+        "src": "https://static.wixstatic.com/media/df219d_18a7de9253d64f7cb8021ee7921da08a~mv2.jpg",
+        "width": 4000,
+        "height": 3000,
+        "title": "INZBC Annual Address 2026 Panel Discussion at AUT Auckland",
+        "alt": "Bharat Chawla at the lectern beside the five INZBC Annual Address panellists at AUT.",
+        "caption": "INZBC Chair Bharat Chawla moderates the Annual Address panel at Auckland University of Technology on 4 December 2026.",
+        "description": "Bharat Chawla and the five panellists during the Annual Address panel at AUT.",
+        "keywords": [
+          "INZBC",
+          "Annual Address 2026",
+          "Panel discussion",
+          "AUT Auckland"
+        ]
+      },
+      "support": {
+        "src": "https://static.wixstatic.com/media/df219d_add6f27fcd6b4f0bafd6e28f32c1d3e0~mv2.jpeg",
+        "width": 2048,
+        "height": 1536,
+        "title": "INZBC and Telangana Chambers MoU Signing at the 2026 Annual Address",
+        "alt": "Two representatives sign documents at a table while guests stand behind them.",
+        "caption": "INZBC and the Telangana Chambers of Commerce and Industry sign a memorandum at the Annual Address on 4 December 2026.",
+        "description": "The signing of the INZBC and Telangana Chambers memorandum during the Annual Address.",
+        "keywords": [
+          "INZBC",
+          "Annual Address 2026",
+          "Telangana",
+          "Memorandum of understanding"
+        ]
+      },
+      "related": [
+        {
+          "label": "INZBC’s FTA business guidance",
+          "href": "/fta"
+        },
+        {
+          "label": "Watch the Annual Address highlights and panel discussion",
+          "href": "/#gallery-title"
+        },
+        {
+          "label": "New opportunities for investment and innovation",
+          "href": "/news/india-new-zealand-fta-investment-innovation"
+        }
+      ]
+    },
+    "body": [
+      {
+        "type": "p",
+        "text": "A lower tariff can make a sale possible. A local partner, a viable price and the ability to deliver make it repeatable. That distinction ran through the India New Zealand Business Council’s Annual Address at Auckland University of Technology (AUT) on 4 December. With the [New Zealand–India Free Trade Agreement (FTA)](https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/new-zealand-india-free-trade-agreement) in force since 20 October, 2027 gives businesses a full year to put it to work."
+      },
+      {
+        "type": "p",
+        "text": "AUT’s Amy Malcolm, Assistant Vice-Chancellor Engagement and Head of the Vice-Chancellor’s Office, began with the relationships that make joint work possible. She pointed to education, research, entrepreneurship and the connections that Indian students and graduates sustain through AUT. For businesses, those links deserve attention early. A university partner can help a company test an idea, find specialist capability and build a working relationship in the market before committing to a larger project."
+      },
+      {
+        "type": "p",
+        "text": "India’s High Commissioner to New Zealand, Her Excellency Muanpuii Saiawi, made the case for looking at what the two countries could develop together. She highlighted India’s scale, capital, digital capability and manufacturing strength, with technology, science and innovation offering scope for joint work. The commercial implication is that a New Zealand firm with specialist know-how might find its best route into India through a company that can help adapt and produce a solution locally. An Indian company could likewise use a New Zealand research or industry partnership to validate a product. The [Strategic Partnership and Roadmap to 2030](https://www.mfat.govt.nz/en/countries-and-regions/asia/india/partnerships/new-zealand-india-strategic-partnership) give both governments a basis for supporting such cooperation. Businesses still need to agree who brings the technology, who funds development and who takes the product to market."
+      },
+      {
+        "type": "p",
+        "text": "INZBC Chief Executive Sunil Kaushal framed the Council’s next phase around the decisions firms face after gaining preferential access. Which market should they enter first? Who can distribute their product? What will it cost to build trust and stay in the market? In 2027, INZBC’s priorities include exporter readiness, sector intelligence and targeted delegations. A useful measure of that work will be what happens after an introduction, whether a business secures a distributor, starts a joint project or identifies a regulatory obstacle that needs government attention."
+      },
+      {
+        "type": "p",
+        "text": "The panel, moderated by INZBC Chair Bharat Chawla, showed why the answers differ by sector and by state. Tyler Hammond, co-founder and director of Marlborough’s Tiraki Wines, drew on a recent visit to Mumbai. Alcohol rules vary by state, and a distributor who understands the local trade matters. His example of wine sold by the glass in restaurants also suggests a way to test demand. An exporter can look at which venues reorder before trying to widen distribution."
+      },
+      {
+        "type": "p",
+        "text": "Karthik Maheshwaram, President of the Telangana Chambers of Commerce and Industry, approached the question from the buyer’s side. He identified timber and aluminium as possible inputs for Telangana manufacturers and pointed to pharmaceuticals and information technology as capabilities the state could offer New Zealand businesses. The memorandum signed by the two chambers that evening gives firms a local point of contact. Its value will depend on whether it leads to introductions around specific buyer needs and investment proposals."
+      },
+      {
+        "type": "p",
+        "text": "Mike Stephens, Special Advisor, Industry Growth at the Ministry for Primary Industries, brought the discussion back to consistent quality and supply. A food or fibre exporter needs to know what volume it can sustain and at what specification before taking on a buyer. Franky Wang, Head of Asia Business Activation at Bank of New Zealand, highlighted the financial and organisational commitment required, especially for small firms without staff on the ground. BLACKCAPS cricketer Ajaz Patel added the perspective of sport, pointing to India’s capability in sports technology and the resilience required to build relationships. Together, those observations suggest a practical starting point: pick one market, budget for follow-through and choose a partner who can help test demand before you scale."
+      },
+      {
+        "type": "p",
+        "text": "Associate Professor Antje Fiedler, Director of the New Zealand Asia Institute, closed with thanks to those who made the evening possible. For INZBC and its partners, 2027 will be measured in businesses that are ready to enter a market and partnerships that progress to a first order or joint project."
+      }
+    ]
   },
   {
     slug: "india-new-zealand-fta-new-opportunities-for-investment-and-innovation",

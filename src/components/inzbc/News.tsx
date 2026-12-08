@@ -1,8 +1,8 @@
-import { useRef, useState } from 'react';
-import { X } from 'lucide-react';
-import { Dialog } from './Dialog';
 import { Image } from '@/components/ui/image';
-import type { NewsPost } from './news';
+import { X } from 'lucide-react';
+import { useRef, useState } from 'react';
+import { Dialog } from './Dialog';
+import type { NewsEditorialPhoto, NewsPost } from './news';
 
 const FOCUS =
   'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-lime';
@@ -47,6 +47,15 @@ export function renderInline(text: string): React.ReactNode {
   return nodes;
 }
 
+export function NewsEditorialFigure({ photo, lead = false }: { photo: NewsEditorialPhoto; lead?: boolean }) {
+  return (
+    <figure className={lead ? 'mt-8' : 'my-8'}>
+      <Image src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading={lead ? 'eager' : 'lazy'} fetchPriority={lead ? 'high' : 'auto'} decoding={lead ? 'sync' : 'async'} className="h-auto w-full rounded-2xl" />
+      <figcaption className="mt-3 text-sm leading-relaxed text-foreground/75">{photo.caption}</figcaption>
+    </figure>
+  );
+}
+
 /** The same supplied article copy in the news dialog and its dedicated page. */
 export function NewsArticleContent({
   post,
@@ -74,6 +83,9 @@ export function NewsArticleContent({
               ))}
             </ul>
           );
+        }
+        if (i === 5 && post.editorial) {
+          return <div key={i}><p>{renderInline(block.text)}</p><NewsEditorialFigure photo={post.editorial.support} /></div>;
         }
         return <p key={i}>{renderInline(block.text)}</p>;
       })}
