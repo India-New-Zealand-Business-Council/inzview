@@ -47,10 +47,16 @@ export function renderInline(text: string): React.ReactNode {
   return nodes;
 }
 
+function editorialRendition(photo: NewsEditorialPhoto, width: number) {
+  const height = Math.round(width * photo.height / photo.width);
+  const filename = photo.src.endsWith('.jpeg') ? 'support.jpeg' : 'lead.jpg';
+  return `${photo.src}/v1/fit/w_${width},h_${height},q_85/${filename}`;
+}
+
 export function NewsEditorialFigure({ photo, lead = false }: { photo: NewsEditorialPhoto; lead?: boolean }) {
   return (
     <figure className={lead ? 'mt-8' : 'my-8'}>
-      <Image src={photo.src} width={photo.width} height={photo.height} alt={photo.alt} loading={lead ? 'eager' : 'lazy'} fetchPriority={lead ? 'high' : 'auto'} decoding={lead ? 'sync' : 'async'} className="h-auto w-full rounded-2xl" />
+      <Image src={editorialRendition(photo, 960)} srcSet={lead ? undefined : [480, 960, 1440].map(width => `${editorialRendition(photo, width)} ${width}w`).join(', ')} sizes={lead ? undefined : '(max-width: 48rem) calc(100vw - 3rem), 48rem'} width={photo.width} height={photo.height} alt={photo.alt} loading={lead ? 'eager' : 'lazy'} fetchPriority={lead ? 'high' : 'auto'} decoding={lead ? 'sync' : 'async'} className="h-auto w-full rounded-2xl" />
       <figcaption className="mt-3 text-sm leading-relaxed text-foreground/75">{photo.caption}</figcaption>
     </figure>
   );
