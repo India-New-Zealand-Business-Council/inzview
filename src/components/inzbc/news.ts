@@ -41,6 +41,7 @@ export type NewsEditorialPhoto = {
 export type NewsPost = {
   editorial?: {
     draft: boolean;
+    publishedOn?: string;
     author: string;
     section: string;
     standfirst: string;
@@ -131,7 +132,8 @@ export const NEWS_POSTS: readonly NewsPost[] = [
       "description": "At the INZBC Annual Address 2026, business leaders explored how to use the New Zealand–India FTA, choose local partners and turn market access into sales."
     },
     "editorial": {
-      "draft": true,
+      "draft": false,
+      "publishedOn": "2026-12-08",
       "author": "India New Zealand Business Council",
       "section": "Thought leadership",
       "standfirst": "The INZBC Annual Address showed where the India–New Zealand trade agreement meets commercial reality, from choosing the right Indian state to financing market entry and building partnerships that can deliver.",
