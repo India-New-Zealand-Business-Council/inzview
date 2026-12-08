@@ -184,6 +184,7 @@ function VideoCarousel() {
             <li>How sport and technology can support stronger ties</li>
           </ul>
           <p><a href="/fta" className="underline">INZBC’s FTA business guidance</a></p>
+          <p><a href="/news/inzbc-annual-address-2026-nz-india-fta" className="underline">Read the Annual Address thought leadership article</a></p>
         </>
       ),
       src: 'https://video.wixstatic.com/video/df219d_56de8cb1eedc456bb6f99070e404cfb2/file',
