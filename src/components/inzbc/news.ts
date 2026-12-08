@@ -261,7 +261,7 @@ export const NEWS_POSTS: readonly NewsPost[] = [
     "body": [
       {
         "type": "p",
-        "text": "A lower tariff can make a sale possible. A local partner, a viable price and the ability to deliver make it repeatable. That distinction ran through the India New Zealand Business Council’s Annual Address at Auckland University of Technology (AUT) on 4 December. With the [New Zealand–India Free Trade Agreement (FTA)](https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/new-zealand-india-free-trade-agreement) in force since 20 October, 2027 gives businesses a full year to put it to work."
+        "text": "A lower tariff can make a sale possible. A local partner, a viable price and the ability to deliver make it repeatable. That distinction ran through the India New Zealand Business Council’s Annual Address at Auckland University of Technology ([AUT](https://www.aut.ac.nz/international)) on 4 December. With the [New Zealand–India Free Trade Agreement (FTA)](https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/new-zealand-india-free-trade-agreement) in force since 20 October, 2027 gives businesses a full year to put it to work."
       },
       {
         "type": "p",
@@ -269,7 +269,7 @@ export const NEWS_POSTS: readonly NewsPost[] = [
       },
       {
         "type": "p",
-        "text": "India’s High Commissioner to New Zealand, Her Excellency Muanpuii Saiawi, made the case for looking at what the two countries could develop together. She highlighted India’s scale, capital, digital capability and manufacturing strength, with technology, science and innovation offering scope for joint work. The commercial implication is that a New Zealand firm with specialist know-how might find its best route into India through a company that can help adapt and produce a solution locally. An Indian company could likewise use a New Zealand research or industry partnership to validate a product. The [Strategic Partnership and Roadmap to 2030](https://www.mfat.govt.nz/en/countries-and-regions/asia/india/partnerships/new-zealand-india-strategic-partnership) give both governments a basis for supporting such cooperation. Businesses still need to agree who brings the technology, who funds development and who takes the product to market."
+        "text": "[India’s High Commissioner to New Zealand](https://www.hciwellington.gov.in/), Her Excellency Muanpuii Saiawi, made the case for looking at what the two countries could develop together. She highlighted India’s scale, capital, digital capability and manufacturing strength, with technology, science and innovation offering scope for joint work. The commercial implication is that a New Zealand firm with specialist know-how might find its best route into India through a company that can help adapt and produce a solution locally. An Indian company could likewise use a New Zealand research or industry partnership to validate a product. The [Strategic Partnership and Roadmap to 2030](https://www.mfat.govt.nz/en/countries-and-regions/asia/india/partnerships/new-zealand-india-strategic-partnership) give both governments a basis for supporting such cooperation. Businesses still need to agree who brings the technology, who funds development and who takes the product to market."
       },
       {
         "type": "p",
