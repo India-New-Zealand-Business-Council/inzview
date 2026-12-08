@@ -189,8 +189,8 @@ export const NEWS_POSTS: readonly NewsPost[] = [
   {
     "slug": "inzbc-annual-address-2026-nz-india-fta",
     "title": "After the FTA, the next deal is a local one",
-    "date": "Thought leadership · Draft",
-    "sortKey": "",
+    "date": "7 December 2026",
+    "sortKey": "2026-12-07",
     "cover": "https://static.wixstatic.com/media/df219d_18a7de9253d64f7cb8021ee7921da08a~mv2.jpg",
     "coverFit": "contain",
     "alt": "Bharat Chawla at the lectern beside the five INZBC Annual Address panellists at AUT.",

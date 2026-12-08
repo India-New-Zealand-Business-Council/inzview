@@ -13,6 +13,7 @@ const FOCUS =
 /** A shareable destination for articles supplied with their own URL and SEO settings. */
 export default function NewsArticlePage({ post }: { post: NewsPost }) {
   const editorial = post.editorial;
+  const isAnnualAddress = post.slug === 'inzbc-annual-address-2026-nz-india-fta';
   return (
     <div className="min-h-screen bg-white font-paragraph text-foreground">
       <ScrollProgress />
@@ -28,15 +29,15 @@ export default function NewsArticlePage({ post }: { post: NewsPost }) {
             </Link>
           </nav>
           <header>
-            {editorial && <p className="text-sm font-medium text-plum">{editorial.section}</p>}
-            {!editorial?.draft && <time dateTime={post.sortKey} className="text-sm font-medium text-plum">{post.date}</time>}
+            {editorial && !isAnnualAddress && <p className="text-sm font-medium text-plum">{editorial.section}</p>}
+            {!editorial?.draft && !isAnnualAddress && <time dateTime={post.sortKey} className="text-sm font-medium text-plum">{post.date}</time>}
             <h1 id="article-title" className="mt-3 font-heading text-3xl font-semibold leading-tight tracking-tight text-ink sm:text-5xl">
               {post.title}
             </h1>
             {editorial ? (
               <>
                 <p className="mt-5 max-w-3xl text-xl leading-relaxed">{editorial.standfirst}</p>
-                <p className="mt-4 text-sm font-medium text-plum">{editorial.author}{editorial.draft && ' · Publication date to be set on release'}</p>
+                <p className="mt-4 text-sm font-medium text-plum">{editorial.author}{isAnnualAddress ? <> · <time dateTime={post.sortKey}>{post.date}</time></> : editorial.draft && ' · Publication date to be set on release'}</p>
                 <NewsEditorialFigure photo={editorial.lead} lead />
               </>
             ) : post.cover ? (
