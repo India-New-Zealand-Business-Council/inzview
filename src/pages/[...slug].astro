@@ -1,13 +1,14 @@
 ---
-import { SEO } from '@wix/seo/components';
-import { loadSEOTagsServiceConfig } from '@wix/seo/services';
 import { Head } from "@/components/Head";
 import AppRouter from "@/components/Router";
+import { NewsArticleContent, NewsEditorialFigure } from '@/components/inzbc/News';
 import { ART, LINKS } from "@/components/inzbc/content";
 import { SITE_NAME, absoluteUrl, seoForPath } from "@/lib/seo";
-import "@wix/wix-vibe-plugins/plugins-vars.css";
-import "@wix/wix-vibe-plugins/plugins-theme.css";
 import "@/styles/global.css";
+import { SEO } from '@wix/seo/components';
+import { loadSEOTagsServiceConfig } from '@wix/seo/services';
+import "@wix/wix-vibe-plugins/plugins-theme.css";
+import "@wix/wix-vibe-plugins/plugins-vars.css";
 
 /*
  * This file serves every URL on the site, so everything in it is per-request: the page
@@ -60,14 +61,27 @@ const organizationLd = {
 
 // NewsArticle JSON-LD for article pages
 const { NEWS_POSTS } = await import('@/components/inzbc/news');
-const currentArticle = NEWS_POSTS.find((post) => post.path === Astro.url.pathname);
+const currentArticle = NEWS_POSTS.find((post) => post.path === Astro.url.pathname.replace(/\/$/, ''));
+const editorial = currentArticle?.editorial;
+const editorialImage = (photo: NonNullable<typeof editorial>['lead']) => ({
+  '@type': 'ImageObject',
+  contentUrl: photo.src,
+  width: photo.width,
+  height: photo.height,
+  name: photo.title,
+  caption: photo.caption,
+  description: photo.description,
+  keywords: photo.keywords,
+});
 const newsArticleLd = currentArticle ? {
   '@context': 'https://schema.org',
-  '@type': 'NewsArticle',
+  '@type': editorial ? 'Article' : 'NewsArticle',
   headline: currentArticle.title,
   description: currentArticle.seo?.description ?? currentArticle.excerpt,
-  image: absoluteUrl(currentArticle.cover?.startsWith('http') ? currentArticle.cover : `/blog/${currentArticle.cover}`),
-  datePublished: currentArticle.sortKey,
+  image: editorial ? [editorialImage(editorial.lead), editorialImage(editorial.support)] : absoluteUrl(currentArticle.cover?.startsWith('http') ? currentArticle.cover : `/blog/${currentArticle.cover}`),
+  ...(!editorial?.draft && { datePublished: currentArticle.sortKey }),
+  ...(editorial && !editorial.draft && { dateModified: currentArticle.sortKey }),
+  ...(editorial && { articleSection: editorial.section, keywords: editorial.keywords, inLanguage: 'en-NZ' }),
   author: {
     '@type': 'Organization',
     name: SITE_NAME,
@@ -93,9 +107,21 @@ if (currentArticle?.cover === 'https://static.wixstatic.com/media/df219d_76e8444
 }
 ---
 
-<html lang="en" class="w-full min-h-full">
+<html lang={editorial ? "en-NZ" : "en"} class="w-full min-h-full">
   <head>
     <Head />
+    {editorial && currentArticle && (
+      <>
+        <title>{seo.title}</title>
+        <link rel="canonical" href={absoluteUrl(currentArticle.path!)} />
+        <meta property="og:title" content={currentArticle.title} />
+        <meta property="og:url" content={absoluteUrl(currentArticle.path!)} />
+        <meta property="og:site_name" content={SITE_NAME} />
+        <meta property="og:image:alt" content={editorial.lead.alt} />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={currentArticle.title} />
+      </>
+    )}
     {isHomePage ? (
       <>
         <title>India New Zealand Business Council | Trade, FTA and Events</title>
@@ -109,14 +135,14 @@ if (currentArticle?.cover === 'https://static.wixstatic.com/media/df219d_76e8444
         <meta property="og:description" content={seo.description} />
       </>
     )}
-    <meta name="robots" content={stakeholderPreview ? "noindex,nofollow" : "index, follow"} />
+    <meta name="robots" content={stakeholderPreview || editorial?.draft ? "noindex,nofollow" : "index, follow"} />
     <meta property="og:image" content={shareImage} />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content={ogImageHeight} />
+    <meta property="og:image:width" content={editorial?.lead.width ?? 1200} />
+    <meta property="og:image:height" content={editorial?.lead.height ?? ogImageHeight} />
     {currentArticle && <meta property="og:type" content="article" />}
     <meta name="twitter:description" content={seo.description} />
     <meta name="twitter:image" content={shareImage} />
-    <meta name="twitter:image:alt" content={seo.title} />
+    <meta name="twitter:image:alt" content={editorial?.lead.alt ?? seo.title} />
     <script
       type="application/ld+json"
       is:inline
@@ -129,11 +155,26 @@ if (currentArticle?.cover === 'https://static.wixstatic.com/media/df219d_76e8444
         set:html={JSON.stringify(newsArticleLd)}
       />
     )}
-    {!isHomePage && <SEO.Tags seoTagsServiceConfig={seoTagsServiceConfig} slot="seo-tags" />}
+    {!isHomePage && !editorial && <SEO.Tags seoTagsServiceConfig={seoTagsServiceConfig} slot="seo-tags" />}
   </head>
   <body class="w-full min-h-full">
     <div id="root" class="w-full min-h-full">
-      <AppRouter client:only="react" />
+      <AppRouter client:only="react">
+        {editorial && currentArticle && (
+          <main slot="fallback" class="mx-auto max-w-4xl px-6 py-12 font-paragraph">
+            <article aria-labelledby="article-fallback-title">
+              <p class="text-sm text-plum">{editorial.section}</p>
+              <h1 id="article-fallback-title" class="mt-3 font-heading text-3xl text-ink sm:text-5xl">{currentArticle.title}</h1>
+              <p class="mt-5 text-xl">{editorial.standfirst}</p>
+              <p class="mt-4 text-sm text-plum">{editorial.author}{editorial.draft ? ' · Publication date to be set on release' : ''}</p>
+              {!editorial.draft && <time datetime={currentArticle.sortKey}>{currentArticle.date}</time>}
+              <NewsEditorialFigure photo={editorial.lead} lead />
+              <div class="mx-auto mt-10 max-w-3xl space-y-5 leading-relaxed"><NewsArticleContent post={currentArticle} heading="h2" /></div>
+              <aside class="mt-10"><h2>Related INZBC resources</h2><ul>{editorial.related.map(({ href, label }) => <li><a href={href}>{label}</a></li>)}</ul></aside>
+            </article>
+          </main>
+        )}
+      </AppRouter>
     </div>
   </body>
 </html>

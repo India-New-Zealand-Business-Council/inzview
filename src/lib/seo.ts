@@ -1,5 +1,5 @@
-import { PAGES } from '@/components/inzbc/pages';
 import { NEWS_POSTS } from '@/components/inzbc/news';
+import { PAGES } from '@/components/inzbc/pages';
 
 /*
  * Per-route SEO metadata.
@@ -134,6 +134,6 @@ export function allRoutes(): string[] {
   return [
     '/', '/fta', '/fta/explainer',
     ...PAGES.map((p) => p.path).filter((p) => p !== '/fta'),
-    ...NEWS_POSTS.flatMap((post) => post.path ? [post.path] : []),
+    ...NEWS_POSTS.flatMap((post) => post.path && !post.editorial?.draft ? [post.path] : []),
   ];
 }
