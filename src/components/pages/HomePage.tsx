@@ -1682,12 +1682,14 @@ function LatestNewsCard({
   );
 }
 
-/** The three newest posts, as cards, with a button to the full News page. Sits after the
+/** The featured Annual Address article and three other posts, with a link to the full News page. Sits after the
     Publications/Intelligence section and before Partners - after the FTA and stats area,
     before the final call-to-action section, per the brief. */
 function LatestNews() {
   const { active, open, close } = useNewsDialog();
-  const latest = NEWS_POSTS.slice(0, 3);
+  const annualAddress = NEWS_POSTS.find((post) => post.slug === 'inzbc-annual-address-2026-nz-india-fta');
+  const otherPosts = NEWS_POSTS.filter((post) => post !== annualAddress).slice(0, 3);
+  const latest = annualAddress ? [annualAddress, ...otherPosts] : otherPosts;
 
   return (
     <section className="home-latest-news home-section" aria-labelledby="latest-news-title">
