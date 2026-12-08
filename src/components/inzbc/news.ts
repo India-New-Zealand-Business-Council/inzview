@@ -277,19 +277,19 @@ export const NEWS_POSTS: readonly NewsPost[] = [
       },
       {
         "type": "p",
-        "text": "The panel, moderated by INZBC Chair Bharat Chawla, showed why the answers differ by sector and by state. Tyler Hammond, co-founder and director of Marlborough’s Tiraki Wines, drew on a recent visit to Mumbai. Alcohol rules vary by state, and a distributor who understands the local trade matters. His example of wine sold by the glass in restaurants also suggests a way to test demand. An exporter can look at which venues reorder before trying to widen distribution."
+        "text": "The panel, moderated by INZBC Chair Bharat Chawla, showed why the answers differ by sector and by state. Tyler Hammond, co-founder and director of Marlborough’s [Tiraki Wines](https://www.tiraki.nz/), drew on a recent visit to Mumbai. Alcohol rules vary by state, and a distributor who understands the local trade matters. His example of wine sold by the glass in restaurants also suggests a way to test demand. An exporter can look at which venues reorder before trying to widen distribution."
       },
       {
         "type": "p",
-        "text": "Karthik Maheshwaram, President of the Telangana Chambers of Commerce and Industry, approached the question from the buyer’s side. He identified timber and aluminium as possible inputs for Telangana manufacturers and pointed to pharmaceuticals and information technology as capabilities the state could offer New Zealand businesses. The memorandum signed by the two chambers that evening gives firms a local point of contact. Its value will depend on whether it leads to introductions around specific buyer needs and investment proposals."
+        "text": "Karthik Maheshwaram, President of the [Telangana Chambers of Commerce and Industry](https://tecci.org/), approached the question from the buyer’s side. He identified timber and aluminium as possible inputs for Telangana manufacturers and pointed to pharmaceuticals and information technology as capabilities the state could offer New Zealand businesses. The memorandum signed by the two chambers that evening gives firms a local point of contact. Its value will depend on whether it leads to introductions around specific buyer needs and investment proposals."
       },
       {
         "type": "p",
-        "text": "Mike Stephens, Special Advisor, Industry Growth at the Ministry for Primary Industries, brought the discussion back to consistent quality and supply. A food or fibre exporter needs to know what volume it can sustain and at what specification before taking on a buyer. Franky Wang, Head of Asia Business Activation at Bank of New Zealand, highlighted the financial and organisational commitment required, especially for small firms without staff on the ground. BLACKCAPS cricketer Ajaz Patel added the perspective of sport, pointing to India’s capability in sports technology and the resilience required to build relationships. Together, those observations suggest a practical starting point: pick one market, budget for follow-through and choose a partner who can help test demand before you scale."
+        "text": "Mike Stephens, Special Advisor, Industry Growth at the [Ministry for Primary Industries](https://www.mpi.govt.nz/), brought the discussion back to consistent quality and supply. A food or fibre exporter needs to know what volume it can sustain and at what specification before taking on a buyer. Franky Wang, Head of Asia Business Activation at [Bank of New Zealand](https://www.bnz.co.nz/), highlighted the financial and organisational commitment required, especially for small firms without staff on the ground. [BLACKCAPS](https://www.nzc.nz/international/blackcaps/) cricketer Ajaz Patel added the perspective of sport, pointing to India’s capability in sports technology and the resilience required to build relationships. Together, those observations suggest a practical starting point: pick one market, budget for follow-through and choose a partner who can help test demand before you scale."
       },
       {
         "type": "p",
-        "text": "Associate Professor Antje Fiedler, Director of the New Zealand Asia Institute, closed with thanks to those who made the evening possible. For INZBC and its partners, 2027 will be measured in businesses that are ready to enter a market and partnerships that progress to a first order or joint project."
+        "text": "Associate Professor Antje Fiedler, an INZBC board member, closed with thanks to those who made the evening possible. For INZBC and its partners, 2027 will be measured in businesses that are ready to enter a market and partnerships that progress to a first order or joint project."
       }
     ]
   },
