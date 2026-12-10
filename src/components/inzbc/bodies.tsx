@@ -1801,6 +1801,12 @@ function PublicationsBody() {
     <>
       <NewsletterArchive bg="mist" newEditions={[
         {
+          label: 'December 2026',
+          body: 'Catch up on the INZBC Annual Address and the November Business, Sport and Innovation Summit. This edition shares practical advice for exporters entering India in 2027 and updates from Christchurch, Chennai and Gujarat.',
+          href: 'https://eomail5.com/web-version?p=d45032ee-ee19-11f1-84db-d33a5f9c3449&pt=campaign&t=1796898418&s=a2ded864d4dec5257bda81daf7432cc6e42b15dd067a1ed632820a90d6be3810',
+          cover: 'https://gallery.eomail5.com/7c09a731-1c9f-11eb-a3d0-06b4694bee2a%2F01a235ec-b8de-7e4a-93a8-d297f0cbfe76.png',
+        },
+        {
           label: 'November 2026',
           body: 'The New Zealand–India Free Trade Agreement is in force. This edition shares official resources to help exporters get started and previews the New Zealand India Business, Sport and Innovation Summit.',
           href: 'https://eomail5.com/web-version?p=a1ba5c62-d8d7-11f1-ac86-5528a71d958f&pt=campaign&t=1793907958&s=3decd37f799b44aa742b306a6df4eef57ca880d4d8ff10ab2971396759c018f5',
