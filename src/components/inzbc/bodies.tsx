@@ -1724,7 +1724,9 @@ function KiaOraIssueRow({
 /** Shared by the Publications and Newsletters pages so there is one real send archive,
  *  not two copies that can drift apart. bg picks the section background to fit each
  *  page's own alternation. */
-function NewsletterArchive({ bg = 'mist' }: { bg?: 'mist' | 'white' }) {
+type NewsletterEdition = { label: string; body: string; href: string; cover?: string };
+
+function NewsletterArchive({ bg = 'mist', newEditions = [] }: { bg?: 'mist' | 'white'; newEditions?: NewsletterEdition[] }) {
   const [latestNewsletter, ...otherNewsletters] = NEWSLETTER_EDITIONS;
 
   return (
@@ -1796,7 +1798,14 @@ function PublicationsBody() {
 
   return (
     <>
-      <NewsletterArchive bg="mist" />
+      <NewsletterArchive bg="mist" newEditions={[
+        {
+          label: 'November 2026',
+          body: 'The New Zealand–India Free Trade Agreement is in force. This edition shares official resources to help exporters get started and previews the New Zealand India Business, Sport and Innovation Summit.',
+          href: 'https://eomail5.com/web-version?p=a1ba5c62-d8d7-11f1-ac86-5528a71d958f&pt=campaign&t=1793907958&s=3decd37f799b44aa742b306a6df4eef57ca880d4d8ff10ab2971396759c018f5',
+          cover: 'https://gallery.eomail5.com/7c09a731-1c9f-11eb-a3d0-06b4694bee2a%2F01a1aa2c-57f2-7585-8990-6d844cd85a0b.png',
+        },
+      ]} />
 
       <section className="bg-white px-6 py-24">
         <div className="mx-auto max-w-6xl">
