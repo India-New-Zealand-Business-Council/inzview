@@ -1727,7 +1727,8 @@ function KiaOraIssueRow({
 type NewsletterEdition = { label: string; body: string; href: string; cover?: string };
 
 function NewsletterArchive({ bg = 'mist', newEditions = [] }: { bg?: 'mist' | 'white'; newEditions?: NewsletterEdition[] }) {
-  const [latestNewsletter, ...otherNewsletters] = NEWSLETTER_EDITIONS;
+  const editions: NewsletterEdition[] = [...newEditions, ...NEWSLETTER_EDITIONS];
+  const [latestNewsletter, ...otherNewsletters] = editions;
 
   return (
       <section className={bg === 'white' ? 'bg-white px-6 py-24' : 'bg-mist px-6 py-24'}>
@@ -1743,7 +1744,7 @@ function NewsletterArchive({ bg = 'mist', newEditions = [] }: { bg?: 'mist' | 'w
           <div className="mt-10 grid gap-6 lg:grid-cols-5 lg:gap-10">
             <Reveal className="lg:col-span-3">
               <article className="flex h-full flex-col overflow-hidden rounded-2xl bg-white shadow-sm">
-                {'cover' in latestNewsletter ? (
+                {latestNewsletter.cover ? (
                   <Image
                     src={latestNewsletter.cover}
                     alt={`Cover of the INZBC ${latestNewsletter.label} newsletter`}
