@@ -188,10 +188,6 @@ export const NEWS_POSTS: readonly NewsPost[] = [
     "body": [
       {
         "type": "p",
-        "text": "The University of Waikato has signed a letter of intent with Telangana's Department of Higher Education to explore opening a branch campus in Hyderabad. If it goes ahead, it would be the first branch campus in India for a New Zealand university."
-      },
-      {
-        "type": "p",
         "text": "For Indian students, a Hyderabad campus could provide a way to earn a New Zealand university qualification closer to home. It could also open up joint research, academic exchanges and internships with local employers. Hyderabad's strengths in information technology, pharmaceuticals and biotechnology give educators and businesses several areas to explore together."
       },
       {

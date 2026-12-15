@@ -37,7 +37,7 @@ export default function NewsArticlePage({ post }: { post: NewsPost }) {
             {editorial ? (
               <>
                 <p className="mt-5 max-w-3xl text-xl leading-relaxed">{editorial.standfirst}</p>
-                <p className="mt-4 text-sm font-medium text-plum">{editorial.author}{isAnnualAddress ? <> · <time dateTime={post.sortKey}>{post.date}</time></> : editorial.draft && ' · Publication date to be set on release'}</p>
+                <p className="mt-4 text-sm font-medium text-plum">{editorial.author}{isAnnualAddress ? <> · <time dateTime={post.sortKey}>{post.date}</time></> : !editorial.draft && <> · <time dateTime={post.sortKey}>{post.date}</time></>}</p>
                 <NewsEditorialFigure photo={editorial.lead} lead />
               </>
             ) : post.cover ? (
