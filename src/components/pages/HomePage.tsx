@@ -1687,9 +1687,8 @@ function LatestNewsCard({
     before the final call-to-action section, per the brief. */
 function LatestNews() {
   const { active, open, close } = useNewsDialog();
-  const annualAddress = NEWS_POSTS.find((post) => post.slug === 'inzbc-annual-address-2026-nz-india-fta');
-  const otherPosts = NEWS_POSTS.filter((post) => post !== annualAddress).slice(0, annualAddress ? 2 : 3);
-  const latest = annualAddress ? [annualAddress, ...otherPosts] : otherPosts;
+  const sortedPosts = [...NEWS_POSTS].sort((a, b) => b.sortKey.localeCompare(a.sortKey));
+  const latest = sortedPosts.slice(0, 3);
 
   return (
     <section className="home-latest-news home-section" aria-labelledby="latest-news-title">

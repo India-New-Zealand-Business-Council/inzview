@@ -1410,6 +1410,7 @@ function NewsCard({
 
 function NewsBody() {
   const { active, open, close } = useNewsDialog();
+  const sortedPosts = [...NEWS_POSTS].sort((a, b) => b.sortKey.localeCompare(a.sortKey));
 
   return (
     <>
@@ -1417,12 +1418,12 @@ function NewsBody() {
         <div className="mx-auto max-w-6xl">
           <Reveal>
             <p className="max-w-2xl text-foreground">
-              All {NEWS_POSTS.length} posts, newest first. Select a card to read the full
+              All {sortedPosts.length} posts, newest first. Select a card to read the full
               article.
             </p>
           </Reveal>
           <div className="mt-10 grid gap-6 sm:grid-cols-2 md:grid-cols-3">
-            {NEWS_POSTS.map((post, i) => (
+            {sortedPosts.map((post, i) => (
               <NewsCard key={post.slug} post={post} delay={i * 0.05} onOpen={open} />
             ))}
           </div>
