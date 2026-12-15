@@ -118,6 +118,97 @@ export const FTA_IP_ARTICLE = {
 
 export const NEWS_POSTS: readonly NewsPost[] = [
   {
+    "slug": "university-of-waikato-hyderabad-campus",
+    "title": "University of Waikato explores branch campus in Hyderabad",
+    "date": "10 December 2026",
+    "sortKey": "2026-12-10",
+    "cover": "https://static.wixstatic.com/media/df219d_31fd37292f804783b32580df4091fedb~mv2.jpg",
+    "alt": "Hyderabad city skyline beneath a pink sunset.",
+    "excerpt": "The University of Waikato and the Telangana Government have agreed to explore a branch campus in Hyderabad that could expand access to New Zealand qualifications and create opportunities for research and industry collaboration.",
+    "path": "/news/university-of-waikato-hyderabad-campus",
+    "seo": {
+      "title": "University of Waikato explores Hyderabad campus | INZBC",
+      "description": "The University of Waikato has signed a letter of intent with Telangana to explore a Hyderabad branch campus and new education, research and industry links."
+    },
+    "editorial": {
+      "draft": true,
+      "author": "India New Zealand Business Council",
+      "section": "Education and research",
+      "standfirst": "The University of Waikato has signed a letter of intent with Telangana's Department of Higher Education to explore opening a branch campus in Hyderabad. If it goes ahead, it would be the first branch campus in India for a New Zealand university.",
+      "keywords": [
+        "University of Waikato",
+        "Higher education",
+        "Hyderabad",
+        "Telangana",
+        "India–New Zealand relations"
+      ],
+      "lead": {
+        "src": "https://static.wixstatic.com/media/df219d_31fd37292f804783b32580df4091fedb~mv2.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "Hyderabad city skyline",
+        "alt": "Hyderabad city skyline beneath a pink sunset.",
+        "caption": "Hyderabad, Telangana, India. Photo: shivaphotographyy / Pixabay.",
+        "description": "Hyderabad city skyline at sunset",
+        "keywords": [
+          "Hyderabad",
+          "Telangana",
+          "India",
+          "skyline",
+          "sunset"
+        ]
+      },
+      "support": {
+        "src": "https://static.wixstatic.com/media/df219d_31fd37292f804783b32580df4091fedb~mv2.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "Hyderabad city skyline",
+        "alt": "Hyderabad city skyline beneath a pink sunset.",
+        "caption": "Hyderabad, Telangana, India. Photo: shivaphotographyy / Pixabay.",
+        "description": "Hyderabad city skyline at sunset",
+        "keywords": [
+          "Hyderabad",
+          "Telangana",
+          "India",
+          "skyline",
+          "sunset"
+        ]
+      },
+      "related": [
+        {
+          "label": "INZBC's FTA business guidance",
+          "href": "/fta"
+        },
+        {
+          "label": "University of Waikato announcement",
+          "href": "https://www.waikato.ac.nz/news-events/news/waikato-takes-first-step-towards-establishing-campus-in-india/"
+        }
+      ]
+    },
+    "body": [
+      {
+        "type": "p",
+        "text": "The University of Waikato has signed a letter of intent with Telangana's Department of Higher Education to explore opening a branch campus in Hyderabad. If it goes ahead, it would be the first branch campus in India for a New Zealand university."
+      },
+      {
+        "type": "p",
+        "text": "For Indian students, a Hyderabad campus could provide a way to earn a New Zealand university qualification closer to home. It could also open up joint research, academic exchanges and internships with local employers. Hyderabad's strengths in information technology, pharmaceuticals and biotechnology give educators and businesses several areas to explore together."
+      },
+      {
+        "type": "p",
+        "text": "The proposal comes as India and New Zealand expand ties under their [free trade agreement](https://www.inzbc.org/fta). Working with local employers could help the university identify where its teaching and research can meet skills needs in Telangana. The university says it will consider student demand, industry needs and the state government's priorities as it develops its academic plans."
+      },
+      {
+        "type": "p",
+        "text": "Further discussions, planning and regulatory approvals are required before the university can decide whether to establish the campus."
+      },
+      {
+        "type": "p",
+        "text": "[Read the University of Waikato announcement](https://www.waikato.ac.nz/news-events/news/waikato-takes-first-step-towards-establishing-campus-in-india/)"
+      }
+    ]
+  },
+  {
     "slug": "inzbc-annual-address-2026-nz-india-fta",
     "title": "After the FTA, the next deal is a local one",
     "date": "7 December 2026",

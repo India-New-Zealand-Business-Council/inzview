@@ -106,7 +106,7 @@ const router = createBrowserRouter(
           element: <ZespriKiwifruitsPage />,
           routeMetadata: { pageIdentifier: 'zespri-india-kiwifruit-grower-cooperation' },
         },
-        ...NEWS_POSTS.filter((post) => post.path && !['new-zealand-food-exports-india-nzte-research', 'new-zealand-wool-exports-india-raj-group', 'zespri-india-kiwifruit-grower-cooperation'].includes(post.slug)).map((post) => ({
+        ...NEWS_POSTS.filter((post) => post.path && !['new-zealand-food-exports-india-nzte-research', 'new-zealand-wool-exports-india-raj-group', 'zespri-india-kiwifruit-grower-cooperation', 'university-of-waikato-hyderabad-campus'].includes(post.slug)).map((post) => ({
           path: post.path!.replace(/^\//, ''),
           element: <NewsArticlePage post={post} />,
           routeMetadata: { pageIdentifier: post.slug },
