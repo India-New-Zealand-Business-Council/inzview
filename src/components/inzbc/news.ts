@@ -118,6 +118,93 @@ export const FTA_IP_ARTICLE = {
 
 export const NEWS_POSTS: readonly NewsPost[] = [
   {
+    "slug": "yuge-yugeen-bharat-museum-new-delhi",
+    "title": "India plans first gallery at New Delhi's Yuge Yugeen Bharat Museum for late 2027",
+    "date": "17 December 2026",
+    "sortKey": "2026-12-17",
+    "cover": "https://static.wixstatic.com/media/df219d_24da55af37da4a3c8fb8f02ac22f7cf5~mv2.jpg",
+    "alt": "The North Block of the Central Secretariat on Raisina Hill, New Delhi.",
+    "excerpt": "New Delhi's historic North and South Blocks are being converted into the Yuge Yugeen Bharat Museum. Its first gallery is expected to open in late 2027.",
+    "path": "/news/yuge-yugeen-bharat-museum-new-delhi",
+    "seo": {
+      "title": "Yuge Yugeen Bharat Museum eyes late 2027 opening | INZBC",
+      "description": "New Delhi's Yuge Yugeen Bharat Museum is expected to open its first gallery in late 2027 as India repurposes the historic North and South Blocks."
+    },
+    "editorial": {
+      "draft": true,
+      "author": "India New Zealand Business Council",
+      "section": "Culture and tourism",
+      "standfirst": "New Delhi's historic North and South Blocks on Raisina Hill are being converted into the Yuge Yugeen Bharat Museum. The first gallery is expected to open in late 2027, with a phased development programme through 2030–31.",
+      "keywords": [
+        "Yuge Yugeen Bharat Museum",
+        "New Delhi",
+        "Indian heritage",
+        "cultural tourism",
+        "cultural exchange"
+      ],
+      "lead": {
+        "src": "https://static.wixstatic.com/media/df219d_24da55af37da4a3c8fb8f02ac22f7cf5~mv2.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "North Block, New Delhi",
+        "alt": "The North Block of the Central Secretariat on Raisina Hill, New Delhi.",
+        "caption": "North Block, New Delhi, photographed in 2024. Photo: BhuyanBhaskar / Wikimedia Commons, CC BY-SA 4.0.",
+        "description": "The North Block of the Central Secretariat on Raisina Hill, New Delhi",
+        "keywords": [
+          "North Block",
+          "New Delhi",
+          "Raisina Hill",
+          "Central Secretariat",
+          "architecture"
+        ]
+      },
+      "support": {
+        "src": "https://static.wixstatic.com/media/df219d_24da55af37da4a3c8fb8f02ac22f7cf5~mv2.jpg",
+        "width": 1920,
+        "height": 1280,
+        "title": "North Block, New Delhi",
+        "alt": "The North Block of the Central Secretariat on Raisina Hill, New Delhi.",
+        "caption": "North Block, New Delhi, photographed in 2024. Photo: BhuyanBhaskar / Wikimedia Commons, CC BY-SA 4.0.",
+        "description": "The North Block of the Central Secretariat on Raisina Hill, New Delhi",
+        "keywords": [
+          "North Block",
+          "New Delhi",
+          "Raisina Hill",
+          "Central Secretariat",
+          "architecture"
+        ]
+      },
+      "related": [
+        {
+          "label": "Wikimedia Commons: North Block of Central Secretariat",
+          "href": "https://commons.wikimedia.org/wiki/File:North_Block_of_Central_Secretariat,_New_Delhi.jpg"
+        },
+        {
+          "label": "Creative Commons BY-SA 4.0 License",
+          "href": "https://creativecommons.org/licenses/by-sa/4.0/"
+        }
+      ]
+    },
+    "body": [
+      {
+        "type": "p",
+        "text": "India is turning two of New Delhi's most recognisable government buildings into the Yuge Yugeen Bharat Museum. The [Indian government approved the project in November 2026](https://www.pib.gov.in/PressReleaseIframePage.aspx?Lang=1&PRID=2334961&Reg=3). It will preserve the historic architecture of the North and South Blocks on Raisina Hill and give the buildings a new public role as a place to learn about India's cultural heritage."
+      },
+      {
+        "type": "p",
+        "text": "India's [Press Information Bureau expects the first gallery, Adornment, to open in North Block in late 2027](https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160801&id=160801&lang=2&reg=48). The gallery will explore how jewellery, clothing and other forms of adornment vary across India. The government has outlined a phased development programme through the 2030–31 financial year. An exact opening day for the first gallery and a date for the full museum are yet to be confirmed."
+      },
+      {
+        "type": "p",
+        "text": "In an [interview with BBC Travel's Eliot Stein](https://www.bbc.com/travel/article/20261210-india-is-opening-the-worlds-largest-museum), architect Kulapat Yantrasast described plans to draw on collections from across India and involve Indian artisans in reworking the interiors. The [government's plans for future galleries and conservation facilities](https://www.pib.gov.in/PressReleaseIframePage.aspx?Lang=1&PRID=2334961&Reg=3) include themes such as architecture, languages and scripts, mathematics and astronomy, and the movement of goods and ideas. The project also includes storage and conservation facilities to care for the collections."
+      },
+      {
+        "type": "p",
+        "text": "For New Zealand travellers, the museum could become a starting point for exploring India's regional histories and living traditions during a visit to New Delhi. For museum and heritage professionals in both countries, the project offers a case study in adapting historic buildings for public use and presenting collections from many communities in one institution. As galleries open in stages, tour operators and educators could build visits around different themes."
+      }
+    ]
+  },
+  {
     "slug": "university-of-waikato-hyderabad-campus",
     "title": "University of Waikato explores branch campus in Hyderabad",
     "date": "10 December 2026",
